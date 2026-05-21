@@ -1,0 +1,6 @@
+{
+  "name": "Cálculo II: Series Numéricas",
+  "description": "Una página web interactiva para aprender sobre series numéricas, de Taylor, de Maclaurin y de Fourier para Cálculo II.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
